@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Datos locales y archivos generados
+*.sqlite3
+exports/*
+!exports/.gitkeep
+data/*
+!data/.gitkeep
+
+# Logs y copias de seguridad
+*.log
+*.bak
+*.zip
+
+# Configuración de IDE y sistema operativo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

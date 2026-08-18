@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="priceflowGradient" x1="32" y1="24" x2="224" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5D8BFF"/>
+      <stop offset="1" stop-color="#21B7A8"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="58" fill="url(#priceflowGradient)"/>
+  <rect x="54" y="143" width="30" height="51" rx="8" fill="#FFFFFF" opacity="0.92"/>
+  <rect x="105" y="107" width="30" height="87" rx="8" fill="#FFFFFF" opacity="0.96"/>
+  <rect x="156" y="70" width="30" height="124" rx="8" fill="#FFFFFF"/>
+  <path d="M54 117C77 117 86 103 105 94C125 84 144 86 164 66" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M151 62L174 59L170 82" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
